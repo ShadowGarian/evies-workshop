@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#171c24">
-<title>Evie's Workshop — Version 11.13</title>
+<title>Evie's Workshop — Version 11.14</title>
 <style>
 :root{color-scheme:dark;--bg:#10151d;--panel:#20262e;--panel-deep:#151a22;--line:#3e4248;--paper:#e7dac3;--muted:#a4a5a7;--gold:#e9b869;--gold-d:#92643a;--teal:#86d4ce;--good:#9bd6a7;--danger:#ed957f;--shadow:0 12px 35px #03070a70;--r:10px;font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;font-size:15px;}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 18% 0%,#36312d 0%,#151c26 40%,var(--bg) 85%);color:var(--paper);min-height:100vh}button,input,select{font:inherit}button{cursor:pointer;color:inherit;touch-action:manipulation}button:disabled{cursor:not-allowed;opacity:.42}button:focus-visible,input:focus-visible{outline:3px solid var(--teal);outline-offset:3px}button:hover:not(:disabled){filter:brightness(1.1)}button:active:not(:disabled){transform:translateY(1px)}[hidden]{display:none!important}.shell{max-width:1560px;margin:auto;padding:0 26px 24px}.topbar{height:79px;display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid #ffffff12;margin-bottom:22px}.brand{display:flex;align-items:center;gap:13px;min-width:190px}.brand-icon{width:49px;height:49px;border:1px solid #b07c44;border-radius:10px;display:grid;place-items:center;background:linear-gradient(145deg,#513a2d,#221f23);box-shadow:inset 0 0 0 3px #181719,0 0 20px #d2761430;color:#e8bc79;font-size:25px;font-weight:800}.brand h1{font:600 30px/1.05 Georgia,serif;margin:0;color:#fff0d6;letter-spacing:-.8px}.brand small{font-size:12px;color:#b2a899}.stats{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:flex-end}.stat{border:1px solid #ffffff15;background:#171b23b5;border-radius:8px;padding:8px 14px;display:flex;align-items:center;gap:10px;min-height:49px}.stat-icon{font-size:20px;color:var(--gold)}.stat small{display:block;font-size:10px;text-transform:uppercase;letter-spacing:1.3px;color:#a5a4a2;line-height:1.1}.stat b{font-size:19px;font-variant-numeric:tabular-nums;line-height:1.2}.stat.reputation .stat-icon{color:var(--teal)}.utility{border:1px solid #ffffff25;border-radius:8px;background:#1b2029;padding:11px;min-width:44px;font-weight:600}.main{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(350px,1fr);gap:18px;align-items:start}.left,.right{min-width:0;display:grid;gap:16px}.panel{background:linear-gradient(160deg,#3030358c,#202630 70%);border:1px solid #ffffff1a;border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}.panel-head{padding:18px 20px 13px;display:flex;align-items:center;justify-content:space-between;gap:12px}.panel h2{font:600 24px/1.15 Georgia,serif;margin:0;color:#f4e5c9}.panel h3{margin:0;color:#f4e5c9;font:600 19px/1.2 Georgia,serif}.muted{color:var(--muted);font-size:13px;line-height:1.4}.kicker{font-size:11px;color:#c7ad87;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}.scene{position:relative;min-height:300px;height:clamp(270px,33vw,460px);border-bottom:1px solid #ffffff20;overflow:hidden;background:#282b32}.scene-art{position:absolute;inset:0;background-image:linear-gradient(0deg,#10141db8 0%,transparent 34%),url("assets/workshop.webp");background-size:cover;background-position:center 56%;image-rendering:auto}.scene::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 55px #0a0c10ac;background:linear-gradient(#0c10194d,transparent 20%,transparent 75%,#0c10194d)}.scene-top{position:absolute;top:17px;left:19px;right:17px;display:flex;justify-content:space-between;align-items:center;z-index:2}.scene-label,.daylight{background:#10151de0;border:1px solid #ffffff28;border-radius:7px;padding:8px 12px;backdrop-filter:blur(8px);color:#e7d9bf;font-size:13px;font-weight:650}.scene-label span{color:var(--gold);margin-right:5px}.daylight{font-size:12px;color:#d4c3a7}.scene-bottom{position:absolute;bottom:20px;left:20px;right:20px;z-index:2;display:flex;align-items:end;justify-content:space-between;gap:12px}.scene-title{font:600 clamp(27px,3vw,43px)/1 Georgia,serif;color:#fff0d1;text-shadow:0 3px 15px #000;margin:0 0 5px;letter-spacing:-.8px}.scene-status{color:#e4c5a2;text-shadow:0 2px 7px #000;font-size:13px}.close-day{background:#151b24d9;border:1px solid #d6ab6f8a;color:#f4d9ad;border-radius:8px;padding:11px 13px;white-space:nowrap;font-size:13px;font-weight:650;backdrop-filter:blur(6px)}.ribbon{display:grid;grid-template-columns:repeat(3,1fr);gap:0;padding:0;background:#181e27}.ribbon>div{padding:14px 17px;display:flex;gap:11px;align-items:center;border-right:1px solid #ffffff13}.ribbon>div:last-child{border:0}.mat-icon{height:37px;width:37px;flex:none;border-radius:7px;border:1px solid #d8c4a43a;display:grid;place-items:center;background:linear-gradient(140deg,#3e4249,#252b32);font-size:22px;color:#bfc6cf}.mat-icon.crystal{color:#81d4df;background:linear-gradient(145deg,#254b58,#25313f);border-color:#69bec542}.mat-icon.parts{color:#e2b476;background:linear-gradient(145deg,#493f32,#2d2c32)}.ribbon b{font-size:17px;display:block;line-height:1.15}.ribbon span:not(.mat-icon){font-size:12px;color:#aaa8a6}.work-body{padding:0 20px 20px}.workempty{display:flex;align-items:center;gap:16px;padding:19px 17px;background:#171e29a9;border:1px dashed #646267;border-radius:8px;min-height:104px}.workempty .icon{font-size:27px;color:#bca17a;width:48px;height:48px;display:grid;place-items:center;background:#353139;border:1px solid #b29d6b48;border-radius:8px}.workempty b{display:block;margin-bottom:5px}.active-title{display:flex;align-items:center;gap:13px;margin-bottom:16px}.order-symbol{display:grid;place-items:center;flex:none;width:46px;height:46px;border-radius:8px;background:#342e31;border:1px solid #c597624e;color:#e6bc85;font-size:23px}.active-title h3{margin:0 0 3px}.quality-tag{margin-left:auto;align-self:flex-start;white-space:nowrap;color:var(--teal);font-size:12px;border:1px solid #75d5cd38;padding:5px 8px;border-radius:5px;background:#1e393a50}.stage-path{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px}.step{padding:8px 9px;border-radius:6px;background:#151b24;border:1px solid #ffffff16;color:#9d9e9d;font-size:12px;display:flex;align-items:center;gap:8px;white-space:nowrap}.step .dot{display:grid;place-items:center;flex:none;width:19px;height:19px;border:1px solid #ffffff20;border-radius:50%;font-size:10px}.step.current{color:#f5dfb7;background:#4b382d;border-color:#d7a2637a;font-weight:650}.step.done{color:#b6dfbf}.step.done .dot{color:#a7eeb3;border-color:#9be8a763;background:#284337}.stagebox{padding:14px 15px;border:1px solid #ffffff14;border-radius:8px;background:#141b24a5;min-height:118px}.stage-desc{margin:5px 0 14px;color:#a9acb1;font-size:13px;line-height:1.4}.btn{border:1px solid #89623d;color:#1f1914;background:linear-gradient(#f5d092,#dca863);border-radius:7px;padding:10px 14px;min-height:39px;font-weight:750;display:inline-flex;align-items:center;justify-content:center;gap:8px;box-shadow:inset 0 1px 0 #fff6db79,0 3px 8px #0003}.btn.secondary{background:#262d38;border-color:#ffffff22;color:#ded8cd;box-shadow:none;font-weight:650}.btn.teal{background:linear-gradient(#a8e0d0,#6cbbb6);border-color:#509d98;color:#17292a}.btn.block{width:100%}.stage-footer{display:flex;justify-content:space-between;align-items:center;gap:8px}.gauge{height:24px;position:relative;border-radius:6px;border:1px solid #ffffff26;background:linear-gradient(90deg,#8d4741,#a56c3f 17%,#3d5357 50%,#a56c3f 83%,#8d4741);overflow:hidden;margin-bottom:10px}.target-range{position:absolute;top:0;bottom:0;background:#7ec9a6ad;border:1px solid #b9f8c6;box-shadow:0 0 15px #94f0b980 inset}.needle{position:absolute;top:0;bottom:0;width:4px;border:1px solid #0e1215;background:white;box-shadow:0 0 8px #fff;transform:translateX(-50%);left:0}.gauge-labels{display:flex;justify-content:space-between;color:#a6adb1;font-size:11px;margin-bottom:10px}.tune-layout{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin-bottom:12px}.rune-block{display:grid;gap:5px;justify-items:center}.rune-block small{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.8px}.rune-token{display:grid;place-items:center;height:48px;width:64px;border:1px solid #75d5cd55;border-radius:8px;background:#1b333b;box-shadow:inset 0 0 14px #8be5e522;color:#ace8df;font-size:28px}.rune-controls{display:flex;gap:6px;align-items:center}.rune-button{width:31px;height:35px;font-size:20px;border:1px solid #ffffff25;background:#292f3a;border-radius:5px}.result{display:flex;align-items:center;gap:15px;padding:18px;background:#1b312a;border:1px solid #75c78d47;border-radius:8px}.result .big{font:30px Georgia,serif;color:var(--good)}.result b{display:block}.result small{color:#b3c7b6}.result .btn{margin-left:auto}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-bottom:1px solid #ffffff20;background:#171d26}.tab{border:0;border-bottom:2px solid transparent;background:none;color:#a2a7ad;padding:15px 8px;font-size:13px;font-weight:650}.tab.selected{color:#efcc96;border-bottom-color:#dfa86b;background:linear-gradient(0deg,#ca8a3c21,transparent)}.tab:focus-visible{outline-offset:-3px}.sidebody{padding:17px}.side-title{display:flex;align-items:start;justify-content:space-between;gap:10px;margin-bottom:15px}.side-title h2{font-size:23px}.side-title p{margin:5px 0 0}.chip{font-size:11px;color:#d8b781;border:1px solid #c69a6044;background:#44372c6b;border-radius:999px;padding:5px 9px;white-space:nowrap}.orders{display:grid;gap:10px}.order{background:linear-gradient(155deg,#313039,#202630);border:1px solid #ffffff17;border-radius:9px;padding:12px}.order.current{border-color:#dbac758a;box-shadow:inset 0 0 0 1px #dea96516}.order-top{display:flex;align-items:center;gap:11px;margin-bottom:10px}.order-top .order-symbol{width:42px;height:42px;font-size:22px}.order-top .name{flex:1;min-width:0}.order-top h3{font-family:inherit;font-size:15px;font-weight:700;line-height:1.2;margin:0 0 4px}.order-top .client{color:#a3a5a8;font-size:12px}.reward{color:#f0c57f;font-weight:800;font-size:16px;white-space:nowrap}.order p{color:#c1bdb4;font-size:13px;line-height:1.38;margin:0 0 11px}.order-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.costs{display:flex;gap:5px;flex-wrap:wrap}.cost{display:flex;gap:4px;align-items:center;color:#c3ccd3;background:#171d25;border:1px solid #ffffff14;border-radius:4px;padding:4px 6px;font-size:11px;white-space:nowrap}.cost.lacking{color:var(--danger);border-color:#df917f44}.cost .c-icon{color:#e0b98c}.cost .crystal{color:#8be3e8}.accept{min-height:34px;padding:6px 12px;font-size:12px}.complete-label{font-size:12px;color:var(--good)}.supply-list{display:grid;gap:10px}.supply,.upgrade{border:1px solid #ffffff1a;border-radius:9px;background:#1e252f;padding:13px;display:flex;gap:11px;align-items:center}.supply{align-items:center}.supply .info,.upgrade-info{flex:1;min-width:0}.supply b,.upgrade b{display:block;font-size:14px;margin-bottom:3px}.buy{font-size:12px;min-height:33px;padding:6px 10px;white-space:nowrap}.upgrade{display:grid;grid-template-columns:40px 1fr;align-items:start}.upgrade .mat-icon{font-size:20px}.upgrade-bottom{grid-column:2;display:flex;justify-content:space-between;align-items:center;gap:8px}.upgrade-level{font-size:12px;color:var(--teal)}.note{padding:12px 14px;border:1px solid #b9a17e31;background:#302b2e;border-radius:8px;color:#c0b5a6;font-size:13px;line-height:1.45;margin-top:13px}.diary{padding:14px 17px;display:flex;align-items:center;gap:10px;background:#1d232b;box-shadow:none}.diary-icon{width:37px;height:37px;display:grid;place-items:center;background:#2b3540;color:#8dc9c6;border:1px solid #80c4c337;border-radius:50%;font-size:20px;flex:none}.diary b{font-size:13px;color:#dcc9ad;display:block}.diary span{font-size:13px;line-height:1.4;color:#a5acae}.footline{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:17px;color:#8f9398;font-size:12px}.footline button{border:0;background:none;padding:4px 0; color:#a7b6bb;text-decoration:underline;text-underline-offset:3px;font-size:12px}.save-state{display:flex;align-items:center;gap:6px}.save-state::before{content:"";width:6px;height:6px;border-radius:50%;background:#8dd2a2}.save-state.bad::before{background:#ed957f}.overlay{position:fixed;inset:0;z-index:50;background:#080c12c4;display:grid;place-items:center;padding:20px;backdrop-filter:blur(5px)}.modal{width:min(100%,510px);background:linear-gradient(135deg,#343031,#202631);border:1px solid #be9b666b;border-radius:12px;box-shadow:0 25px 100px #000b;padding:24px;max-height:90vh;overflow:auto}.modal h2{font:600 28px Georgia,serif;margin:0 0 10px;color:#f3e4c7}.modal p{color:#c2c1ba;font-size:14px;line-height:1.6}.modal-buttons{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;margin-top:20px}.modal-title{display:flex;justify-content:space-between;align-items:center;gap:12px}.close-modal{border:0;background:transparent;color:#bbb9b4;font-size:25px;padding:0 6px}.save-actions{display:grid;gap:9px}.save-actions button{justify-content:flex-start}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);z-index:70;max-width:calc(100vw - 30px);border:1px solid #b9ad8a65;background:#171e28ed;box-shadow:0 8px 40px #0006;border-radius:9px;padding:12px 17px;color:#f5e5c7;font-size:14px;text-align:center;pointer-events:none}.toast.good{border-color:#7bc79a85}.settings-grid{display:grid;gap:9px}.next-summary{padding:12px;background:#141b23;border-radius:8px;border:1px solid #ffffff16;display:flex;justify-content:space-between;gap:15px}.next-summary b{color:var(--gold)}.full-title{display:none}
@@ -699,7 +699,7 @@ tickWorld=function(now){
  let dt=lastFrame4?Math.min(.10,(now-lastFrame4)/1000):0;lastFrame4=now;let moved=false;
  if(resting){resting.time+=dt;let b=resting.bed,p=state.world;if(resting.time<.8){let f=resting.time/.8;p.x=resting.px+((b.x+1.5)*16-resting.px)*f;p.y=resting.py+((b.y+2)*16-resting.py)*f;p.dir=3;moved=true;if(resting.join)actorMove(npc,dt,190)}if(resting.time>3.6)resetDay()}
  else if(!stationMode&&$('overlay').hidden&&!dialogue){moved=moveWorld(dt);simSeconds+=dt;advanceClock(dt*.7);lioraTick(dt);customerTick(dt)}
- else{worldKeys.clear();touchKeys.clear();if(stationMode==='tablet'&&!dialogue&&$('overlay').hidden){simSeconds+=dt;advanceClock(dt*.7);lioraTick(dt);customerTick(dt)}else if(['repair','forge'].includes(stationMode)&&!dialogue&&$('overlay').hidden&&['repair','supply','cook'].includes(state.companion.role)){simSeconds+=dt;lioraTick(dt)}}
+ else{worldKeys.clear();touchKeys.clear();if(stationMode==='tablet'&&!dialogue&&$('overlay').hidden){simSeconds+=dt;advanceClock(dt*.7);lioraTick(dt);customerTick(dt)}else if(['repair','forge'].includes(stationMode)&&!dialogue&&$('overlay').hidden&&(['repair','supply','cook'].includes(state.companion.role)||state.shopTrip116?.who==='liora'||dispatchBuyer1114()==='liora')){simSeconds+=dt;lioraTick(dt)}}
  if(!resting&&!floorFade&&!dialogue&&$('overlay').hidden&&(!stationMode||['repair','forge','tablet'].includes(stationMode)))staffTick91(dt);if(now-lastHud>180||wasMoving!==moved){updateWorldHUD();lastHud=now}if(now-lastSave4>3000||(wasMoving&&!moved&&!resting)){if(!resting)save();lastSave4=now}
  wasMoving=moved;drawWorld(now/1000,moved);requestAnimationFrame(tickWorld)
 };
@@ -1079,7 +1079,7 @@ tickWorld=function(now){let dt=lastFrame4?Math.min(.10,(now-lastFrame4)/1000):0;
  if(resting){moved=restTick71(dt)}
  else if(floorFade){worldKeys.clear();touchKeys.clear();advanceFade71(dt);lioraTick(dt)}
  else if(!stationMode&&$('overlay').hidden&&!dialogue){moved=dt>0&&moveWorld(dt);if(!onStairs(state.world)&&!nearGate80(state.world)&&!nearStoreGate81(state.world)&&!zoneGate100(state.world)&&!nearCollectionGate109(state.world))stairsArmed=true;else if(stairsArmed&&moved){if(nearCollectionGate109(state.world))beginCollectionGate109();else if(zoneGate100(state.world))beginZone100(zoneGate100(state.world));else if(nearStoreGate81(state.world))beginStore81(state.world.floor===3?2:3);else if(nearGate80(state.world))beginTown80(state.world.floor===2?0:2);else changeFloor71(!state.world.floor);}simSeconds+=dt;advanceClock(dt*.7);lioraTick(dt);customerTick(dt)}
- else{worldKeys.clear();touchKeys.clear();if(stationMode==='tablet'&&!dialogue&&$('overlay').hidden){simSeconds+=dt;advanceClock(dt*.7);lioraTick(dt);customerTick(dt)}else if(['repair','forge'].includes(stationMode)&&!dialogue&&$('overlay').hidden&&['repair','supply','cook'].includes(state.companion.role)){simSeconds+=dt;lioraTick(dt)}}
+ else{worldKeys.clear();touchKeys.clear();if(stationMode==='tablet'&&!dialogue&&$('overlay').hidden){simSeconds+=dt;advanceClock(dt*.7);lioraTick(dt);customerTick(dt)}else if(['repair','forge'].includes(stationMode)&&!dialogue&&$('overlay').hidden&&(['repair','supply','cook'].includes(state.companion.role)||state.shopTrip116?.who==='liora'||dispatchBuyer1114()==='liora')){simSeconds+=dt;lioraTick(dt)}}
  if(!resting&&!floorFade&&!dialogue&&$('overlay').hidden&&(!stationMode||['repair','forge','tablet'].includes(stationMode)))staffTick91(dt);if(now-lastHud>180||wasMoving!==moved){updateWorldHUD();lastHud=now}if(now-lastSave4>3000||(wasMoving&&!moved&&!resting)){if(!resting&&!floorFade)save();lastSave4=now}wasMoving=moved;drawWorld(now/1000,moved);requestAnimationFrame(tickWorld)};
 const save71=save;save=function(){if(state?.companion&&Number.isFinite(npc.x)&&Number.isFinite(npc.y)&&!resting)state.companion.position={x:npc.x,y:npc.y,floor:npc.floor||0,dir:npc.dir};save71()};
 function restoreLiora71(){let p=state.companion.position;if(p&&Number.isFinite(p.x)&&Number.isFinite(p.y)&&[0,1,2,3,4,5,6,7].includes(p.floor)){let prev=state.world;state.world=p;let valid=!blockedAt(p.x,p.y);state.world=prev;if(valid)Object.assign(npc,p)}}
@@ -1907,13 +1907,14 @@ staffTick91=function(dt){for(let [k,e] of Object.entries(state.employees)){let c
  if(e.mode112!==mode){e.mode112=mode;a.path=[];a.goal='';a.goal96='';a.stall107=0;a.park107=null;a.moving=false;e.activity108=null}
  if(on&&e.recall113===state.day&&a.floor!==0&&state.shopTrip116?.who!==k){a.park107=null;if(!travelStaff91(k,e,0,dt)){e.activity108='Returning to workshop · called in';continue}}
  if(e.recall113===state.day&&a.floor===0){delete e.recall113;save()}
- if(state.shopTrip116?.who===k&&autoTrip116(k,dt,on))continue;
+ if(state.shopTrip116?.who===k&&autoTrip116(k,dt,true))continue;
+ if(!state.shopTrip116&&dispatchBuyer1114()===k&&supplyEligible1114(k)){if(approvalTick118(k,e,dt)||autoTrip116(k,dt,true))continue}
  if(!on&&returnEmployee1111(k,e,dt))continue;if(on&&e.returning1111)delete e.returning1111;
  if(staffPersonalPickup108(k,e,dt))continue;
- if(on&&request118?.who===k&&!state.shopTrip116&&approvalTick118(k,e,dt))continue;
+ if(on&&request118?.who===k&&!state.shopTrip116&&dispatchBuyer1114()===k&&approvalTick118(k,e,dt))continue;
  if(on&&reception118(k,e,dt))continue;
- if(on&&!state.shopTrip116&&approvalTick118(k,e,dt))continue;
- if(on&&!state.shopTrip116&&autoTrip116(k,dt,true))continue;
+ if(on&&!state.shopTrip116&&dispatchBuyer1114()===k&&approvalTick118(k,e,dt))continue;
+ if(on&&!state.shopTrip116&&dispatchBuyer1114()===k&&autoTrip116(k,dt,true))continue;
  if(!on){for(let o of state.orders)if(o.staged113===k)delete o.staged113;if(!scheduled108(e))staffLeisure108(k,e,dt);else{a.park107=null;staffHome108(k,e,dt);e.activity108=shift108(e)?'Waiting for wages':'Off duty · heading home'}continue}
  e.activity108=null;a.park107=null;if(!travelStaff91(k,e,0,dt)){e.activity108='Walking to workshop';continue;}
  if(e.role==='reception'&&!receptionRepair1191(k,e)){dedicatedReception118(k,e,dt)}
@@ -2226,7 +2227,7 @@ function clearLioraRoute114(){clearRoute113(npc);lioraGoal='';npc.park107=null;c
 function clearOvertime114(){if(!state.open)return;delete state.companion.afterHours114;for(let e of Object.values(state.employees))delete e.callClosed114}
 const init114=initLife;initLife=function(s){init114(s);if(s.open||s.companion.afterHours114!==s.day)delete s.companion.afterHours114;for(let e of Object.values(s.employees))if(s.open||e.callClosed114!==s.day)delete e.callClosed114;return s};
 const role114=setRole,command114=commandLiora;
-function directRole114(role){if(!Object.hasOwn(roleNames6,role))return;clearOvertime114();if(!workshopShift1191())state.companion.afterHours114=state.day;lioraMode114='';lioraActivity114='';clearLioraRoute114()}
+function directRole114(role){cancelVisit1114();if(!Object.hasOwn(roleNames6,role))return;clearOvertime114();if(!workshopShift1191())state.companion.afterHours114=state.day;lioraMode114='';lioraActivity114='';clearLioraRoute114()}
 setRole=function(role){directRole114(role);return role114(role)};
 commandLiora=function(role){directRole114(role);return command114(role)};
 const interact114=interact;interact=function(){let was=state.open,r=interact114();if(state.open&&!was){clearOvertime114();save()}return r};
@@ -2385,7 +2386,7 @@ function planBuy116(k,atStore=false,overrideBudget=null){
 }
 function clearBuyRoute116(k){let a=buyActor116(k);if(a){clearRoute113(a);a.park107=null;a.fishing104=false}if(k==='liora'){lioraGoal='';clearTrail110();workTask108=null;freeActivity108=''}}
 function travelBuy116(k,to,dt){let a=buyActor116(k);if(!a)return false;if(k==='liora'&&a.floor===1){if(to===1)return true;npcToFloor71(0,dt);return false}return travelStaff91(k,k==='liora'?{actor:a}:state.employees[k],to,dt)}
-const counter116={x:22*16,y:8.5*16,dir:3},shelf116={x:7.5*16,y:8.5*16,dir:3};
+const counter116={x:33.5*16,y:7.5*16,dir:3},shelf116={x:7.5*16,y:8.5*16,dir:3};
 function finishBuy116(t){let units=Object.values(t.items).reduce((a,b)=>a+b,0);if(units){for(let m of Object.keys(mats))state.materials[m]+=t.items[m];if(t.who!=='liora'&&state.employees[t.who])staffXP92(t.who,'supply');notify(customers[t.who].name+' delivered '+units+' materials to storage.',true)}delete state.shopTrip116;clearBuyRoute116(t.who);saveWorker()}
 function autoTrip116(k,dt,allow=true){
  let t=state.shopTrip116,a=buyActor116(k);if(!a)return false;
@@ -2394,7 +2395,7 @@ function autoTrip116(k,dt,allow=true){
   t=state.shopTrip116={who:k,stage:'out',items:emptyMats(),cost:0,label:p.label};clearBuyRoute116(k);save();notify(customers[k].name+' is heading to the general store for materials.',true)
  }
  if(t.stage==='out'){
-  if(!allow||!(k==='liora'?partnerEligible119():onDuty116(k)&&buyRoles116.has(buyRole116(k)))||!buySettings116(state,k).enabled||!merchantOpen()){delete grants118[k];delete state.shopTrip116;clearBuyRoute116(k);save();return false}
+  if(!allow||!supplyEligible1114(k,true)||!buySettings116(state,k).enabled){delete grants118[k];delete state.shopTrip116;clearBuyRoute116(k);save();return false}
   if(!travelBuy116(k,3,dt*(k==='liora'?1+.06*partnerLevel119('efficiency'):1)))return true;
   if(!walk113(a,counter116,dt,70))return true;
   let p=approvedPlan118(k,true);
@@ -2572,9 +2573,9 @@ document.addEventListener('change',e=>{
  if(e.target.id==='liora-leisure118'){state.companion.leisure118=e.target.checked;clearLioraRoute114();save()}
 });
 const staffTick118=staffTick91;staffTick91=function(dt){
- if(request118&&(!onDuty116(request118.who)||!buySettings116(state,request118.who).enabled)){request118=null;approvalHUD118()}
+ if(request118&&(!urgent1114()||!supplyEligible1114(request118.who)||!buySettings116(state,request118.who).enabled)){request118=null;approvalHUD118()}
  if(receptionOwner118&&(!onDuty116(receptionOwner118)||!state.employees[receptionOwner118]?.reception118||!state.open))clearReception118(receptionOwner118);
- for(let k of Object.keys(grants118))if(!onDuty116(k)&&state.shopTrip116?.who!==k)delete grants118[k];staffTick118(dt)
+ for(let k of Object.keys(grants118))if(!supplyEligible1114(k)&&state.shopTrip116?.who!==k)delete grants118[k];staffTick118(dt)
 };
 /* Liora can take her own time when the workshop is adequately staffed. Work
    remains her selected assignment, and turning the option off recalls her. */
@@ -2654,7 +2655,7 @@ function budget119(k,urgent,overrideBudget=null){
  return Math.max(0,Math.min(cap,state.gold-reserve))
 }
 planBuy116=function(k,atStore=false,overrideBudget=null){
- let p=buySettings116(state,k);if(!p.enabled||!merchantOpen()||!(k==='liora'?partnerEligible119():onDuty116(k)&&buyRoles116.has(buyRole116(k))))return null;
+ let p=buySettings116(state,k);if(!p.enabled||!supplyEligible1114(k,state.shopTrip116?.who===k))return null;
  let target=shortage116(k,atStore);if(!target)return null;let budget=budget119(k,target.urgent,overrideBudget);if(!budget)return null;
  let items=emptyMats(),bulk=k==='liora'&&!target.urgent;
  // Staff buy only the exact missing components of one commission; no extra stock.
@@ -2665,7 +2666,7 @@ planBuy116=function(k,atStore=false,overrideBudget=null){
 };
 neededPlan118=function(k){
  if(k==='liora')return null;let p=buySettings116(state,k),target=shortage116(k);
- if(!p.enabled||!target||!onDuty116(k)||!merchantOpen()||!buyRoles116.has(buyRole116(k)))return null;
+ if(!p.enabled||!target||!supplyEligible1114(k,state.shopTrip116?.who===k))return null;
  let required=cost119(target.lack),remaining=Math.max(0,p.cap-p.spent);
  if(required<=remaining||required>state.gold)return null;
  return planBuy116(k,false,state.gold)
@@ -2688,7 +2689,7 @@ function procurement119(only=null){
  let field=(k,q,label)=>'<label>'+label+'<input type="number" data-buy116="'+k+'" data-field116="'+q+'" min="'+buyLimits116[q][0]+'" max="'+buyLimits116[q][1]+'" step="1" value="'+buySettings116(state,k)[q]+'"></label>';
  let check=k=>'<label class="auto-toggle116"><input type="checkbox" data-buy116="'+k+'" data-field116="enabled" '+(buySettings116(state,k).enabled?'checked':'')+'> Auto-buy materials</label>';
  let spent=k=>'<p class="muted" id="spent116-'+k+'">Spent today: '+buySettings116(state,k).spent+' / '+buySettings116(state,k).cap+' gold</p>';
- let partner='<section class="procurement116"><h3>Workshop supply management</h3><details class="training113" open><summary>Liora · workshop-wide purchasing</summary>'+check('liora')+'<label class="auto-toggle116"><input id="bulk119" type="checkbox" '+(c.bulk119?'checked':'')+'> Bulk restocking</label><p class="muted">Job-critical materials first. Bulk restocking uses the remaining budget and protects unpaid wages and your gold reserve. Orders of 10+ units receive a discount.</p><div class="procurement-fields116">'+field('liora','cap','Daily gold limit')+field('liora','reserve','Gold reserve for bulk orders')+Object.entries(mats).map(([m,v])=>'<b>'+v.label+' · '+state.materials[m]+' in storage</b>'+['min','target'].map(q=>'<label>'+(q==='min'?'Restock below':'Restock to')+'<input type="number" min="0" max="200" step="1" data-stock119="'+m+'" data-level119="'+q+'" value="'+c.stock119[m][q]+'"></label>').join('')).join('')+'</div>'+spent('liora')+'</details>';let staff='<section class="procurement116"><h3>Employee emergency supply runs</h3><p class="muted">Only the missing materials for one immediate commission. Extra gold requires approval; employees cannot bulk restock.</p>'+Object.keys(state.employees).filter(k=>!only||k===only).map(k=>'<details class="training113"'+(only?' open':'')+'><summary>'+customers[k].name+'</summary>'+check(k)+'<div class="procurement-fields116">'+field(k,'cap','Daily allowance')+'</div>'+spent(k)+'</details>').join('')+'</section>';return only==='liora'?partner+'</section>':only?staff:partner+'</section>'+staff
+ let partner='<section class="procurement116"><h3>Workshop supply management</h3><details class="training113" open><summary>Liora · workshop-wide purchasing</summary>'+check('liora')+'<label class="auto-toggle116"><input id="bulk119" type="checkbox" '+(c.bulk119?'checked':'')+'> Bulk restocking</label><p class="muted">Urgent commissions may send Liora out even with customer intake closed. Job-critical materials first. Bulk restocking uses the remaining budget and protects unpaid wages and your gold reserve. Orders of 10+ units receive a discount.</p><div class="procurement-fields116">'+field('liora','cap','Daily gold limit')+field('liora','reserve','Gold reserve for bulk orders')+Object.entries(mats).map(([m,v])=>'<b>'+v.label+' · '+state.materials[m]+' in storage</b>'+['min','target'].map(q=>'<label>'+(q==='min'?'Restock below':'Restock to')+'<input type="number" min="0" max="200" step="1" data-stock119="'+m+'" data-level119="'+q+'" value="'+c.stock119[m][q]+'"></label>').join('')).join('')+'</div>'+spent('liora')+'</details>';let staff='<section class="procurement116"><h3>Employee emergency supply runs</h3><p class="muted">Only the missing materials for one immediate commission, including commissions assigned to others. Extra gold requires approval; employees cannot bulk restock.</p>'+Object.keys(state.employees).filter(k=>!only||k===only).map(k=>'<details class="training113"'+(only?' open':'')+'><summary>'+customers[k].name+'</summary>'+check(k)+'<div class="procurement-fields116">'+field(k,'cap','Daily allowance')+'</div>'+spent(k)+'</details>').join('')+'</section>';return only==='liora'?partner+'</section>':only?staff:partner+'</section>'+staff
 }
 procurementHTML116=procurement119;
 const side119=renderSide;renderSide=function(){side119();if(tab==='tablet')$('sidebody').innerHTML+=trainingHTML119();if(['tablet','supplies','orders'].includes(tab)&&state.orders.some(o=>['rack','carry'].includes(o.loc)&&!o.reserved&&!uint(o.deposit119)))$('sidebody').innerHTML+='<section class="procurement116"><h3>Older commissions</h3><p class="muted">Request an advance for an unfinished commission accepted before deposits were introduced.</p><button class="btn secondary" data-advance119="1">Claim one advance</button></section>'};
@@ -2936,6 +2937,193 @@ const drawGold1113=furnitureDraw;furnitureDraw=function(f,t){drawGold1113(f,t);i
 }};
 const sideGold1113=renderSide;renderSide=function(){sideGold1113();if(tab==='collection')$('sidebody').innerHTML='<div class="note"><b>Payment basket · '+fmt(state.paymentBasket)+' gold awaiting collection</b></div>'+$('sidebody').innerHTML};
 
+
+/* 11.14 — coordinated restocking, partner check-ins and expanded conversations. */
+const init1114=initLife;initLife=function(s){
+ init1114(s);
+ if(!s.supplyDispatch1114){s.supplyDispatch1114=true;buySettings116(s,'liora').enabled=true}
+ if(!s.social1114||typeof s.social1114!=='object')s.social1114={};
+ if(!integer(s.social1114.visitDay,1,999999)||s.social1114.visitDay!==s.day){s.social1114.visitDay=s.day;s.social1114.nextVisit=Math.min(1380,Math.max(480,s.clock+55));}
+ if(!Number.isFinite(s.social1114.nextVisit))s.social1114.nextVisit=s.clock+55;
+ if(typeof s.social1114.visits!=='boolean')s.social1114.visits=true;
+ if(!s.social1114.talk||typeof s.social1114.talk!=='object')s.social1114.talk={};
+ return s
+};
+function urgent1114(){
+ let stock=effectiveStock119();
+ // A shortage is workshop-wide, not tied to the assigned worker. The buyer
+ // may get components for Evie, Liora, or someone else's claimed commission.
+ for(let o of state.orders){
+  if(o.reserved||o.workerReady||!['rack','carry'].includes(o.loc))continue;
+  let lack=Object.fromEntries(Object.entries(orderCost(o)).map(([m,n])=>[m,Math.max(0,n-stock[m]-(o.loc==='carry'?(state.pouch[m]||0):0))]).filter(([,n])=>n>0));
+  if(Object.keys(lack).length)return {lack,label:jobName(o),urgent:true}
+ }
+ return null
+}
+function busyRepair1114(k){return state.orders.some(o=>o.loc==='rack'&&o.reserved&&(k==='liora'?o.worker==='liora':o.employeeId===k))}
+function supplyEligible1114(k,continuing=false){
+ if(!buySettings116(state,k).enabled)return false;
+ if(k==='liora')return !away()&&!state.companion.awayUntil&&!departing&&!resting&&!npc.boat103;
+ let e=state.employees[k];
+ if(!e||e.actor.boat103)return false;
+ // Start during a scheduled, already-paid shift. Finish a run that started
+ // before closing, without cancelling or charging an extra daily wage.
+ return continuing||scheduled108(e)&&state.clock>=360&&state.clock<1200&&e.paidDay===state.day&&e.role!=='off'
+}
+const oldShort1114=shortage116;shortage116=function(k,atStore=false){
+ let u=urgent1114();if(u)return u;
+ if(k!=='liora'||busyRepair1114(k)||['follow','wait'].includes(state.companion.role))return null;
+ // Bulk targets are only for Liora and are never substituted for urgent jobs.
+ return stockNeed119()
+};
+partnerEligible119=function(){return supplyEligible1114('liora',state.shopTrip116?.who==='liora')};
+function dispatchBuyer1114(){
+ let existing=state.shopTrip116;if(existing)return existing.who;
+ if(resting||!state.supplyDispatch1114)return null;
+ let u=urgent1114(), bulk=!u&&stockNeed119();if(!u&&!bulk)return null;
+ if(request118&&supplyEligible1114(request118.who)&&u)return request118.who;
+ for(let k of Object.keys(grants118))if(u&&supplyEligible1114(k)&&!busyRepair1114(k)&&neededPlan118(k))return k;
+ let keys=u?['liora',...Object.keys(state.employees)]:['liora'];
+ let eligible=keys.filter(k=>supplyEligible1114(k)&&!busyRepair1114(k));
+ // A dedicated supply manager gets first choice, then other paid idle staff;
+ // Liora remains the always-available fallback even outside business hours.
+ let priority=k=>k==='liora'?(state.companion.role==='supply'?0:3):buyRole116(k)==='supply'?0:buyRole116(k)==='reception'&&state.open&&queueFront118()>=0?4:1;
+ let ranked=eligible.map(k=>({k,plan:planBuy116(k),priority:priority(k)})).filter(v=>v.plan&&v.plan.cost>0);
+ ranked.sort((a,b)=>b.plan.cost-a.plan.cost||a.priority-b.priority);
+ // Full purchase beats a partial one; only one buyer is ever assigned.
+ if(ranked.length)return ranked[0].k;
+ if(u){for(let k of eligible.filter(k=>k!=='liora').sort((a,b)=>priority(a)-priority(b))){
+   if((retry118[k]||0)>Date.now())continue;
+   let p=planBuy116(k,false,state.gold);if(p&&p.cost>0&&cost119(u.lack)<=state.gold)return k
+ }}
+ // Do not abandon a reserved repair mid-round. Its worker will become
+ // eligible after shelving; if gold is missing, the status explains why.
+ return null
+}
+const buyTrip1114=autoTrip116;autoTrip116=function(k,dt,allow=true){
+ let t=state.shopTrip116;
+ if(!t&&dispatchBuyer1114()!==k)return false;
+ if(t?.who===k&&t.stage==='return')return buyTrip1114(k,dt,true);
+ if(!supplyEligible1114(k,!!t))return t?.who===k?buyTrip1114(k,dt,false):false;
+ return buyTrip1114(k,dt,true)
+};
+function suppliesStatus1114(){
+ let t=state.shopTrip116,u=urgent1114();
+ if(t)return customers[t.who].name+' · '+(t.stage==='out'?'Getting materials':'Delivering materials');
+ if(request118)return customers[request118.who].name+' · Awaiting purchase approval';
+ if(u){let k=dispatchBuyer1114();if(k)return customers[k].name+' · Getting ready to buy supplies';if(state.gold<Math.min(...Object.entries(u.lack).map(([m])=>buyPrice116(m,1))))return 'Material shortage · not enough gold';return 'Material shortage · waiting for available buyer or allowance'}
+ return 'No urgent material shortages'
+}
+const drawSupplies1114=renderSide;renderSide=function(){drawSupplies1114();if(tab==='tablet'&&!staffPage1191){let p=$('sidebody');p.innerHTML=p.innerHTML.replace('<h3>Workshop team</h3>','<div class="note" id="restock-status1114">'+escape6(suppliesStatus1114())+'</div><h3>Workshop team</h3>')}};
+const hud1114=updateWorldHUD;updateWorldHUD=function(){hud1114();let el=$('restock-status1114');if(el)el.textContent=suppliesStatus1114()};
+
+/* Liora walks over to Evie on her own and resumes her previous routine afterward. */
+let visit1114=null;
+function cancelVisit1114(){if(visit1114){visit1114=null;clearRoute113(npc);clearTrail110()}}
+function nextVisit1114(delay=90+Math.floor(Math.random()*65)){
+ state.social1114.visitDay=state.day;state.social1114.nextVisit=state.clock+delay;save()
+}
+function visitPossible1114(){
+ return state.social1114.visits&&!away()&&!state.companion.awayUntil&&!departing&&!resting&&!bathActivity&&!floorFade&&!dialogue&&!stationMode&&$('overlay').hidden&&!state.shopTrip116&&!request118&&!collecting117&&!busyRepair1114('liora')&&!['wait'].includes(state.companion.role)&&!npc.boat103&&!state.world.boat103&&!state.world.collectionOnly109
+}
+function visitPoint1114(p){
+ let list=[];for(let [dx,dy] of [[22,0],[-22,0],[0,22],[0,-22],[17,17],[-17,17],[17,-17],[-17,-17]]){let q={x:p.x+dx,y:p.y+dy};if(validPoint113(npc,q.x,q.y)&&lineValid113(npc,q.x,q.y,p.x,p.y))list.push(q)}
+ return list.sort((a,b)=>Math.hypot(npc.x-a.x,npc.y-a.y)-Math.hypot(npc.x-b.x,npc.y-b.y))[0]
+}
+function visitLine1114(){
+ let night=state.clock>=1200, hungry=state.food&&Object.values(state.food.meals||{}).some(v=>v>0),backlog=state.orders.filter(o=>o.loc==='rack').length;
+ let pool=night?[
+ ['Long day, love. Do you want to unwind together?','I’d love that.','Me too. No repairs for a little while.'],
+ ['I was just thinking about you. How are you feeling?','Better now that you’re here.','Then I’m glad I came over.']
+ ]:backlog>=6?[
+ ['You’ve been working hard, love. Want to take a little breather?','A tiny break sounds good.','Come here. The jobs can wait a moment.'],
+ ['I thought I’d check on you. How are you holding up with all these orders?','I’m doing alright.','Good. Remember we can tackle them together.']
+ ]:[
+ ['Hey, love. I felt like coming over to say hello.','I’m glad you did.','I’m happy whenever I get to spend a little time with you.'],
+ ['A new melody came to me earlier. I thought of you.','You’ll have to sing it for me later.','I will. It’s not quite finished yet!'],
+ ['Have you had a chance to enjoy the day, or have you been too busy?','I could use a little company.','Then I’m right where I should be.']
+ ];
+ if(hungry)pool.push(['There’s food ready at home. Want to eat together later?','That sounds lovely.','I’ll save some for you.']);
+ return pool[Math.floor(Math.random()*pool.length)]
+}
+function startVisitChat1114(){
+ let [line,yes,reply]=visitLine1114();cancelVisit1114();nextVisit1114();
+ speak('liora',line,[[yes,()=>{if(state.relationship.chatDay!==state.day){state.relationship.chatDay=state.day;state.relationship.bond++;save()}speak('liora',reply,[['Hold hands',()=>affectionate111('hold')],['Hug',()=>affectionate111('hug')],['Talk a little more',lioraChat],['See you in a bit',closeDialogue]],'liora','smile')}],['Kiss',()=>affectionate111('kiss')],['Not right now, love',()=>speak('liora','Of course. I’ll catch up with you later.',[['See you later',closeDialogue]],'liora','smile')]],'liora','smile')
+}
+function visitTick1114(dt){
+ if(!visitPossible1114()){cancelVisit1114();return false}
+ if(!visit1114){
+  if(state.clock<state.social1114.nextVisit||state.clock>=1380)return false;
+  // Do not pull her across the entire town just for small talk. Within the
+  // shop she can take the stairs to come say hello.
+  let same=npc.floor===state.world.floor,home=npc.floor<=1&&state.world.floor<=1;
+  if(!same&&!home)return false;
+  visit1114={time:0,floor:state.world.floor};clearRoute113(npc);clearTrail110();npc.park107=null;npc.fishing104=false;leisureActive118=false
+ }
+ visit1114.time+=dt;
+ if(visit1114.floor!==state.world.floor||visit1114.time>24){cancelVisit1114();nextVisit1114(25);return false}
+ if(npc.floor!==state.world.floor){npcToFloor71(state.world.floor,dt);return true}
+ let p=state.world,d=Math.hypot(npc.x-p.x,npc.y-p.y);
+ if(d<=27&&reachable112(npc,p)&&!worldKeys.size&&!touchKeys.size&&!walkPath.length){npc.moving=false;npc.dir=Math.abs(p.x-npc.x)>Math.abs(p.y-npc.y)?(p.x<npc.x?1:2):(p.y<npc.y?3:0);startVisitChat1114();return true}
+ let q=visitPoint1114(p);if(q)walk113(npc,q,dt,86);else npc.moving=false;return true
+}
+const tick1114=lioraTick;lioraTick=function(dt){
+ let t=state.shopTrip116;
+ if(t?.who==='liora'||!t&&dispatchBuyer1114()==='liora'){
+  cancelVisit1114();if(autoTrip116('liora',dt,true))return
+ }
+ if(visitTick1114(dt))return;
+ tick1114(dt)
+};
+const worker1114=worker94;worker94=function(k){let w=worker1114(k);if(k==='liora'&&w&&visit1114)return {...w,activity:'Coming to check on Evie',detail:'Taking a moment to say hello',percent:undefined};return w};
+const sideVisit1114=staffDetail1191;staffDetail1191=function(k){let h=sideVisit1114(k);if(k==='liora')h=h.replace('Schedule & free time</summary>','Schedule & free time</summary><label class="auto-toggle116"><input type="checkbox" id="partner-visits1114" '+(state.social1114.visits?'checked':'')+'> Liora occasionally comes to talk to Evie</label>');return h};
+document.addEventListener('change',e=>{if(e.target.id==='partner-visits1114'){state.social1114.visits=e.target.checked;if(!e.target.checked)cancelVisit1114();else nextVisit1114(20);save()}});
+
+/* Character-specific exchanges, using existing character biographies and current actions. */
+const personality1114={
+ sylvia:{hobby:['I like tending the healing crystals. Their glow is very calming.','A quiet afternoon with a book is a lovely change from healing work.'],day:['A patient had a much easier time today. That made me happy.','I’m trying to take better care of my own gloves. I depend on them so much.'],tip:'If you ever need a healing crystal examined, I’d happily take a look.'},
+ nessa:{hobby:['I’ve been trying tiny alchemical experiments. The unexpected results are my favorite.','I keep a notebook of things that work, and a much longer one of things that don’t.'],day:['My miniature distiller finally behaved today. That felt like a victory.','I found a new recipe, but I think I need to test it twice.'],tip:'Crystals and parts are especially useful for delicate instruments.'},
+ tamsin:{hobby:['I like finding little paths that aren’t on any of the maps.','I’m adding a few more places to my list of somewhere to visit with my sister.'],day:['I took the long way into town. The view was worth it.','My compass has been wonderfully reliable today.'],tip:'The lake looks especially nice if you head there before evening.'},
+ violinist:{hobby:['I’m working on a piece for all four hands. It’s harder than it sounds.','The Violinist’s bow is only for playing today. I’m giving the hammer a rest.'],day:['I rehearsed a difficult passage until it sounded effortless.','My girlfriend and I are trying a new rhythm together.'],tip:'A careful adjustment is often better than hitting something harder.'},
+ mimic:{hobby:['I’m practicing a new drum pattern. Having extra mouths is surprisingly useful for counting.','I like tinkering with little steel-hard objects, as long as I don’t overdo my magic.'],day:['My girlfriend played a melody that I couldn’t get out of my head.','I’m taking it easy after using too much magic earlier.'],tip:'Enchanted things can be surprisingly fragile. I appreciate a careful repair.'},
+ vaelith:{hobby:['I practice precise rift pulses. It helps to stay calm.','I enjoy a long walk when I’m not testing my spatial magic.'],day:['I practiced opening a small, stable rift earlier.','A quiet day in town is a welcome change from the usual adventures.'],tip:'A good repair is worth more than an improvised fix in the middle of a fight.'},
+ mira:{hobby:['I can recognize birds by their songs. I’m still learning a few.','Sometimes I collect wild herbs to trade at the store.'],day:['The trails were quiet this morning. I cleared a few fallen branches.','I spotted an unusual bird on patrol.'],tip:'The woodland paths are best explored while it’s light.'},
+ rowan:{hobby:['I make tea after a long day working outside.','I like figuring out how things fit together without wasting material.'],day:['A tricky bridge repair went better than expected.','My old hammer still has plenty of life in it, thanks to your workshop.'],tip:'A sturdy workbench makes all the difference.'},
+ jun:{hobby:['I collect stamps from the places I deliver letters to.','I like to find a quiet corner to read between deliveries.'],day:['I managed to deliver my packages early today.','I took a parcel to a neighbor on the way back.'],tip:'The town paths are easiest once you know the landmarks.'},
+ beck:{hobby:['I save unusual metal pieces for little experiments.','I enjoy repairing precision devices rather than replacing them.'],day:['I’ve been calibrating a new measuring instrument.','One of my navigation tools is finally steady enough for field testing.'],tip:'Precision matters most when the pieces are small.'},
+ roadadventurer:{hobby:['When I’m not exploring, I like keeping my gear in good order.','I enjoy sitting by the lake after a difficult expedition.'],day:['The guild road was busier than usual today.','I made it back from a trip without too much trouble.'],tip:'Check your equipment before heading toward the ruins.'},
+ guildscout:{hobby:['I like comparing maps of the ruins with my old notes.','Watching the water is a pleasant change from scouting.'],day:['I found a path that I hadn’t marked before.','I’m taking a short break before the next guild expedition.'],tip:'A dependable compass is worth carrying.'},
+ villageguest:{hobby:['I like reading outdoors when the weather is pleasant.','I enjoy walking around Southbank and saying hello to neighbors.'],day:['I finished my errands earlier than I expected.','I’m enjoying a quiet day away from the usual chores.'],tip:'People around town really appreciate your repairs.'},
+ roadtrader:{hobby:['I like hearing stories from the places my customers travel to.','On quiet days I sort my tools and plan the next trip.'],day:['Trade has been steady today.','I had an interesting conversation with another traveler.'],tip:'The general store is a good place to stock up on supplies.'}
+};
+function talkPick1114(k,topic,pool){let m=state.social1114.talk,entry=m[k];if(!entry||entry.day!==state.day)entry=m[k]={day:state.day};let n=Number.isSafeInteger(entry[topic])?entry[topic]:0;entry[topic]=n+1;save();return pool[(state.day+n)%pool.length]}
+function npcLife1114(a,k){
+ let w=state.employees[k]?worker94(k):null;
+ if(w)return 'Right now I’m '+w.activity.toLowerCase().replace(/[.!]+$/,'')+'. '+(w.detail?w.detail+'.':'I’m glad you checked in.');
+ if(a.fishing104)return 'I’m fishing for a little while. It’s peaceful even when the fish aren’t biting.';
+ if(a.park107)return {read:'I’m getting through a good book.',picnic:'I brought something to eat and thought I’d enjoy the fresh air.',camp:'I’m warming up near the campfire.',sit:'I wanted a quiet moment to sit down.',social:'I’m enjoying the company here.'}[a.park107]||'I’m taking a break.';
+ if(a.kind==='queue')return 'I’m waiting to drop off my gear. I hope you haven’t been too busy.';
+ if(a.kind==='pickup')return 'I’m here to collect the equipment you repaired.';
+ if(a.floor===3)return 'I’m browsing the general store. I always find something interesting here.';
+ if(a.floor===4)return 'I came to enjoy Willowmere Lake.';
+ return a.moving?'I’m on my way through town. I don’t mind stopping for a chat.':'I’m taking a little time for myself.'
+}
+const conversation1114=conversation112;conversation112=function(a){
+ conversation1114(a);if(a===npc||!dialogue)return;
+ let k=who112(a),d=dialogue,p=personality1114[k]||{hobby:['I like wandering around town and meeting people.','I enjoy a quiet break by the lake.'],day:['It’s been a full day, but I’m doing well.','A little time outside always helps.'],tip:'I hope the workshop is doing well.'};
+ let back=()=>conversation112(a),reply=(topic,lines)=>()=>speak(k,talkPick1114(k,topic,lines),[['Back',back],['See you later',closeDialogue]],k,'smile');
+ let options=d.choices.filter(x=>x[0]!=='Chat');
+ options.push(['How’s your day going?',reply('day',p.day)],['What are you doing?',()=>speak(k,npcLife1114(a,k),[['Back',back]],k,'smile')],['What do you enjoy doing?',reply('hobby',p.hobby)],['Any advice or local news?',reply('tip',[p.tip,state.clock>=1080?'The town grows quiet around this time. It’s nice seeing the lights come on.':'The general store and lake are both worth a visit today.'])]);
+ let jobs=state.orders.filter(o=>jobCustomer(o)===k&&o.loc!=='collected');
+ if(jobs.length)options.push(['Ask about your equipment',()=>speak(k,jobs.some(o=>o.loc==='pickup')?'I heard something is ready for collection! Thank you.':jobs.some(o=>o.loc==='rack'||o.loc==='carry')?'I know you’re working on my equipment. I appreciate your care.':'I have equipment that needs some attention. I’ll stop by when the shop is open.',[['Back',back]],k,'smile')]);
+ if(state.employees[k])options.push(['Ask how work is going',()=>speak(k,npcLife1114(a,k),[['Back',back]],k,'smile')]);
+ speak(k,d.line,options,k,d.mood)
+};
+const chatPartner1114=lioraChat;lioraChat=function(){
+ chatPartner1114();if(!dialogue)return;let d=dialogue;
+ let options=[...d.choices,['What are you up to?',()=>speak('liora','I’m '+worker94('liora').activity.toLowerCase()+'. But I’m always happy to see you, love.',[['Back',lioraChat]],'liora','smile')],['Ask about her music',()=>speak('liora',talkPick1114('liora','music',['I’ve been humming a new melody. It reminds me of the lake in the morning.','I’m working on a song with a softer chorus. I want it to feel like home.']),[['Back',lioraChat]],'liora','smile')]];
+ speak('liora',d.line,options,d.speaker,d.mood)
+};
 
 state=load();restoreLiora71();if(state.clock>=1200)state.open=false;if(state.world&&Number.isFinite(state.world.x)&&Number.isFinite(state.world.y)&&blockedAt(state.world.x,state.world.y)){let p=state.world,r=roomAt(p.x,p.y),best=null,d=Infinity;for(let y=1;y<ROWS-1;y++)for(let x=1;x<COLS-1;x++){let px=x*16+8,py=y*16+8,dist=Math.hypot(px-p.x,py-p.y);if(dist<d&&roomAt(px,py)===r&&!blockedAt(px,py)){d=dist;best={...p,x:px,y:py}}}if(best)state.world=best}patchWorld();if(state.active)expanded.add(state.active.slot);drawBase();worldReady=true;render();musicUI();openRadioDB();requestAnimationFrame(tickWorld);if(!state.seen){state.seen=true;save();help()}
 
